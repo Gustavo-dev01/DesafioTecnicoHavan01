@@ -1,0 +1,19 @@
+# Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Arquivos temporários do projeto
+log_erro/
+downloads_temp/
+challenge.xlsx
+
+# Arquivos de build e IDE
+.idea/
+*.suo
+*.user

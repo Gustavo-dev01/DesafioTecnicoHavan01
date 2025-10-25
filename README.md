@@ -21,4 +21,4 @@ O script realiza as seguintes etapas:
 1. Clone o repositório:
    ```bash
    git clone https://github.com/Gustavo-dev01/DesafioTecnicoHavan01.git
-   cd DesafioTecnicoHavan01
+   cd DesafioTecnicoHavan01# Adiciona comentário para teste

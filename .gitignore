@@ -12,6 +12,7 @@ env/
 log_erro/
 downloads_temp/
 challenge.xlsx
+chromedriver.exe
 
 # Arquivos de build e IDE
 .idea/
